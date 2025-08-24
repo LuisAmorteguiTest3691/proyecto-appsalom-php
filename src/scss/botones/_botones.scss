@@ -1,0 +1,11 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.boton {
+    @include m.boton(v.$azul, v.$blanco);
+}
+.contenedor-boton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,19 @@
+{
+    "name": "luisa/app-salon_php_mvc_js_sass",
+    "description": "Proyecto Appsalom MVC sql",
+    "type": "proyects",
+    "autoload": {
+        "psr-4": {
+            "MVC\\" : "./",
+            "Controllers\\" : "./controllers",
+            "Model\\" : "./models"
+        }
+    },
+    "authors": [
+        {
+            "name": "LuisAmorteguiTest3691",
+            "email": "luisamortegui.3691@gmail.com"
+        }
+    ],
+    "require": {}
+}
